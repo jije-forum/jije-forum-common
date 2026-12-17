@@ -4,8 +4,8 @@
 `YYYYMMDD_주제_작성자.확장자` 예) `20261217_AppSheet재고관리_홍길동.pdf`
 
 ## 2. 올리는 방법
-- **Write 이상 권한(강사, 프로젝트팀)**: 웹에서 해당 폴더 → `Add file` → `Upload files` → 하단에 변경 설명을 적고 `Commit changes`.
-- **수강생(Triage)**: 저장소를 Fork 하여 올린 뒤 Pull Request를 보내거나, Issue에 파일을 첨부해 주세요. 강사가 검토 후 반영합니다.
+- **Write 이상 권한(Expert, 프로젝트팀)**: 웹에서 해당 폴더 → `Add file` → `Upload files` → 하단에 변경 설명을 적고 `Commit changes`.
+- **School(Triage)**: 저장소를 Fork 하여 올린 뒤 Pull Request를 보내거나, Issue에 파일을 첨부해 주세요. Expert가 검토 후 반영합니다.
 
 ## 3. 올리면 안 되는 것
 - 고객사 실명·재무자료·개인정보 (반드시 익명화)
