@@ -23,6 +23,19 @@ Claude, Google AppSheet, Apps Script 등을 활용해 엑셀 기반 재무·원�
 
 AI·AppSheet·Apps Script 등을 활용한 중소기업 업무 자동화(AX) 교안, 강의자료, 프로젝트 산출물, 사례를 모으는 **공개 교육자료 저장소**입니다.
 
+## JIJE Forum 저장소 구조
+
+자료는 이 공개 저장소와, 회차·프로젝트별 **비공개 저장소**로 나눠 관리합니다. 비공개 저장소는 해당 팀 멤버에게만 열립니다. 회차·프로젝트 목록은 [지제포럼 AX 허브](https://jije-ax-hub.pages.dev/)의 '오프 교육' 메뉴에서도 볼 수 있습니다.
+
+| 저장소 | 공개 | 누가 보나요 | 용도 |
+|---|---|---|---|
+| [jije-forum-common](https://github.com/jije-forum/jije-forum-common) | 공개 | 누구나 | 포럼 소개, 공통교안, 템플릿, 사례 |
+| [lecture-66](https://github.com/jije-forum/lecture-66) | 비공개 | School 66기 (읽기), Expert, 운영진 | 66회차 오프 교육 자료 |
+| [proj-appsheet-inventory](https://github.com/jije-forum/proj-appsheet-inventory) | 비공개 | 프로젝트1팀 (쓰기), Expert, 운영진 | AppSheet 재고관리 프로젝트 |
+| [jije-forum-template](https://github.com/jije-forum/jije-forum-template) | 비공개 | 운영진, Expert | 새 회차·프로젝트 저장소 템플릿 |
+
+새 회차는 `lecture-NN` + `school-NN` 팀, 새 프로젝트는 `proj-<영문이름>` + `project-N` 팀으로 템플릿에서 만듭니다. 끝난 저장소는 보관(Archive)합니다.
+
 ## 폴더 안내
 
 | 폴더 | 내용 | 주 작성자 |
