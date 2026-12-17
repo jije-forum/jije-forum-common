@@ -54,7 +54,7 @@ AI·AppSheet·Apps Script 등을 활용한 중소기업 업무 자동화(AX) 교
 | 운영진 | Admin | 설정, 팀·권한 관리 |
 | Expert (강사) | Maintain | 자료 등록·수정, PR 승인 |
 | 프로젝트 / 프로젝트1·2·3팀 | Write | 자기 프로젝트 폴더에 직접 올리기 |
-| School (수강생) / School 1·2·3차팀 | Triage | 이슈(질문·요청) 작성·분류, PR 제안 |
+| School (수강생) / 회차별 school-NN (예: school-66) | Triage | 이슈(질문·요청) 작성·분류, PR 제안 |
 
 저장소가 공개이므로 GitHub 계정이 있으면 누구나 **읽기와 다운로드**가 가능합니다.
 
