@@ -7,5 +7,5 @@ labels: 가입요청
 
 - 이름:
 - GitHub 아이디:
-- 요청 팀: (예: School 1차팀, 프로젝트1팀, Expert)
+- 요청 팀: (예: school-66, project-1, expert)
 - 소개 한 줄:
